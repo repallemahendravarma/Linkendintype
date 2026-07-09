@@ -1,7 +1,8 @@
 const dotenv=require('dotenv');
+dotenv.config();
+
 const app=require('./app.js');
 const connectDB=require('./db/db.js');
-dotenv.config();
 connectDB()
 .then(()=>{
     app.listen(process.env.PORT,()=>{
